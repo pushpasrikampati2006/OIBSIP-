@@ -1,4 +1,4 @@
-# OIBSIP-# Voice Assistant - OIBSIP Task 1
+# Voice Assistant - OIBSIP Task 1
 
 I made this Voice Assistant as a part of my Oasis Infobyte Python Internship.
 
